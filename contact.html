@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Rasik Fitness Gym</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="page-container">
+
+    <nav class="navbar">
+
+        <h2 class="logo">RASIK FITNESS GYM</h2>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <div class="contact-banner">
+        <h1>CONTACT US</h1>
+        <p>We'd love to hear from you!</p>
+    </div>
+
+    <div class="contact-container">
+
+        <form id="contactForm"> 
+            <!The form element is used to collect data.>
+
+            <label for="name">Full Name *</label>
+            <input type="text" id="name">
+            <!the input tag is used to create interaction 
+            with the user and collect their data.>
+
+            <label for="email">Gmail *</label>
+            <input type="email" id="email">
+
+            <label for="phone">Phone Number *</label>
+            <input
+                type="text"
+                id="phone"
+                maxlength="10"
+                oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+
+            <label for="message">Message (Optional)</label>
+            <textarea
+                id="message"
+                maxlength="150"
+                rows="6"
+                placeholder="Maximum 150 characters"></textarea>
+
+            <input type="submit" value="Send Message">
+
+        </form>
+
+    </div>
+
+    <div class="contact-info">
+
+        <h2>Visit Our Gym</h2>
+
+        <p><strong>Address:</strong> Gothatar, Kathmandu,<br> JalpaChowk,Tokha,<br>Patan,lalitpur</p>
+
+        <p><strong>Phone:</strong> +977-9817036014</p>
+
+        <p><strong>Email:</strong> rasikfitness@gmail.com</p>
+
+        <p><strong>Opening Hours:</strong></p>
+
+        <p>Sunday - Friday : 6:00 AM - 9:00 PM</p>
+
+        <p>Saturday : 7:00 AM - 7:00 PM</p>
+
+    </div>
+
+    <footer>
+
+        <h3>RASIK FITNESS GYM</h3>
+
+        <p>Train Hard. Stay Strong.</p>
+
+        <p>&copy; 2026 Rasik Fitness Gym. All Rights Reserved.</p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+    </div>
+
+</body>
+
+</html>

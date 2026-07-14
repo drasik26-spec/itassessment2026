@@ -1,0 +1,675 @@
+
+
+{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+
+body{
+    background-color:#111;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Navigation Bar */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:black;
+    transition:0.4s ease;
+    z-index:1000;
+    box-sizing:border-box;
+}
+body{
+    padding-top:90px;
+}
+.logo{
+    color:red;
+    font-size:30px;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+}
+
+.navbar ul li{
+    margin-left:25px;
+}
+
+.navbar ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.navbar ul li a:hover{
+    color:red;
+}
+
+
+
+.banner{
+    text-align:center;
+}
+
+.banner img{
+    width:100%;
+    height:550px;
+    object-fit:cover;
+}
+
+
+
+.welcome{
+    text-align:center;
+    padding:50px;
+}
+
+.welcome h1{
+    font-size:50px;
+    color:red;
+    margin-bottom:20px;
+}
+
+.welcome p{
+    font-size:20px;
+    width:70%;
+    margin:auto;
+    line-height:30px;
+}
+
+/* Join Button */
+
+.button{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:red;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-size:20px;
+}
+
+.button:hover{
+    background:white;
+    color:red;
+}
+
+/* Features */
+
+.features{
+    text-align:center;
+    padding:60px;
+}
+
+.features h2{
+    color:red;
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.card{
+    background:#222;
+    width:300px;
+    display:inline-block;
+    margin:20px;
+    padding:25px;
+    border-radius:10px;
+}
+
+.card h3{
+    color:red;
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:25px;
+}
+
+.stats{
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    flex-wrap:nowrap;
+    width:100%;
+    padding:60px 20px;
+    background:black;
+    gap:20px;
+}
+
+.stat-box{
+    flex:1;
+    max-width:250px;
+    padding:25px;
+    text-align:center;
+    background:white;
+    border-radius:10px;
+    transition:0.4s;
+    cursor:pointer;
+}
+
+.stat-box h1{
+    color:red;
+    transition:0.4s;
+}
+
+.stat-box p{
+    color:gray;
+    transition:0.4s;
+}
+
+.stat-box:hover{
+    background:#c0392b;
+    transform:translateY(-10px);
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+.stat-box:hover h1,
+.stat-box:hover p{
+    color:white;
+}
+.progress{
+    width:100%;
+    height:10px;
+    background:#ccc;
+    border-radius:20px;
+    margin-top:15px;
+    overflow:hidden;
+}
+
+
+.progress-bar{
+    width:0;
+    height:100%;
+    background:red;
+    transition:1s;
+}
+
+
+.transformation-box:hover .progress-bar{
+    width:100%;
+}
+
+/* Testimonial */
+
+.testimonial{
+    text-align:center;
+    padding:60px;
+}
+
+.testimonial h2{
+    color:red;
+    margin-bottom:20px;
+}
+
+.testimonial p{
+    font-size:20px;
+    font-style:italic;
+}
+
+/* Footer */
+
+footer{
+    background:black;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+footer h3{
+    color:red;
+    margin-bottom:15px;
+}
+
+footer p{
+    margin:10px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+}
+
+footer a:hover{
+    color:red;
+}
+.banner img{
+    width:100%;
+    height:550px;
+    object-fit:contain;
+    background:black;
+}
+.page-container{
+    max-width:1320px;
+    width:100%;
+    margin:0 auto;
+    padding:0 20px;
+    box-sizing:border-box;
+}
+
+/*about css */
+
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#111;
+    color:white;
+}
+
+/* Navigation */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:black;
+    transition:0.4s ease;
+    z-index:1000;
+    box-sizing:border-box;
+}
+
+body{
+    padding-top:90px;
+}
+.logo{
+    color:red;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+}
+
+.navbar ul li{
+    margin-left:25px;
+}
+
+.navbar ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.navbar ul li a:hover{
+    color:red;
+}
+
+/* Banner */
+
+.banner img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+/* About */
+
+.about{
+    width:80%;
+    margin:50px auto;
+    text-align:center;
+}
+
+.about h1{
+    color:red;
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.about p{
+    font-size:18px;
+    line-height:30px;
+    margin-bottom:20px;
+}
+
+/* Mission */
+
+.mission{
+    width:80%;
+    margin:40px auto;
+    background:#222;
+    padding:30px;
+    border-radius:10px;
+}
+
+.mission h2{
+    color:red;
+    margin-bottom:15px;
+}
+
+.mission p{
+    line-height:28px;
+}
+
+/* Vision */
+
+.vision{
+    width:80%;
+    margin:40px auto;
+    background:#222;
+    padding:30px;
+    border-radius:10px;
+}
+
+.vision h2{
+    color:red;
+    margin-bottom:15px;
+}
+
+.vision p{
+    line-height:28px;
+}
+
+/* Trainers */
+
+.trainers{
+    width:80%;
+    margin:50px auto;
+    text-align:center;
+}
+
+.trainers h2{
+    color:red;
+    margin-bottom:25px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:red;
+    color:white;
+    padding:15px;
+}
+
+td{
+    border:1px solid white;
+    padding:15px;
+    background:#1a1a1a;
+}
+
+/* Footer */
+
+footer{
+    background:black;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+footer h3{
+    color:red;
+    margin-bottom:10px;
+}
+
+footer p{
+    margin:10px 0;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+}
+
+footer a:hover{
+    color:red;
+}
+.page-container{
+    max-width:1320px;
+    width:100%;
+    margin:0 auto;
+    padding:0 20px;
+    box-sizing:border-box;
+}
+/* gallery.html */
+
+
+.gallery-banner{
+    text-align:center;
+    padding:50px;
+    background:#1a1a1a;
+}
+
+.gallery-banner h1{
+    color:red;
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.gallery-banner p{
+    font-size:20px;
+    color:white;
+}
+
+
+
+.gallery{
+    width:90%;
+    margin:50px auto;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.gallery img{
+    width:350px;
+    height:250px;
+    border-radius:10px;
+    border:3px solid red;
+    object-fit:cover;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+    border-color:white;
+    box-shadow:0px 0px 15px red;
+    }
+.page-container{
+    max-width:1320px;
+    width:100%;
+    margin:0 auto;
+    padding:0 20px;
+    box-sizing:border-box;
+}
+/* membership.html*/
+
+
+.membership-banner{
+    background:#1a1a1a;
+    text-align:center;
+    padding:50px;
+}
+
+.membership-banner h1{
+    color:red;
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.membership-banner p{
+    font-size:20px;
+    color:white;
+}
+
+/* Membership Table */
+.membership-table th[colspan]{
+    background:black;
+    color:red;
+    font-size:24px;
+    padding:20px;
+}
+
+.membership-table{
+    width:90%;
+    margin:50px auto;
+}
+
+.membership-table table{
+    width:100%;
+    border-collapse:collapse;
+    background:#222;
+}
+
+.membership-table th{
+    background:red;
+    color:white;
+    padding:15px;
+    font-size:20px;
+}
+
+.membership-table td{
+    border:1px solid white;
+    text-align:center;
+    padding:15px;
+    font-size:18px;
+}
+
+.membership-table tr:hover{
+    background:#333;
+}
+
+/* Benefits */
+
+.benefits{
+    width:80%;
+    margin:50px auto;
+    background:#1a1a1a;
+    padding:30px;
+    border-radius:10px;
+}
+
+.benefits h2{
+    color:red;
+    text-align:center;
+    margin-bottom:25px;
+    font-size:35px;
+}
+
+.benefits ul{
+    list-style:none;
+    padding:0;
+}
+
+.benefits ul li{
+    font-size:20px;
+    margin:15px 0;
+    border-bottom:1px solid gray;
+    padding-bottom:10px;
+}
+.page-container{
+    max-width:1320px;
+    width:100%;
+    margin:0 auto;
+    padding:0 20px;
+    box-sizing:border-box;
+}
+/*contact.html*/
+
+
+.contact-banner{
+    background:#1a1a1a;
+    text-align:center;
+    padding:50px;
+}
+
+.contact-banner h1{
+    color:red;
+    font-size:50px;
+}
+
+.contact-banner p{
+    color:white;
+    font-size:20px;
+}
+
+.contact-container{
+    width:50%;
+    margin:40px auto;
+    background:#222;
+    padding:30px;
+    border-radius:10px;
+}
+
+.contact-container form{
+    display:flex;
+    flex-direction:column;
+}
+
+.contact-container label{
+    margin-top:15px;
+    margin-bottom:5px;
+    font-size:18px;
+}
+
+.contact-container input,
+.contact-container textarea{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    box-sizing:border-box;
+}
+
+.contact-container textarea{
+    resize:none;
+}
+
+.contact-container input[type="submit"]{
+    margin-top:25px;
+    background:red;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.contact-container input[type="submit"]:hover{
+    background:white;
+    color:red;
+}
+
+.contact-info{
+    text-align:center;
+    margin:50px 0;
+}
+
+.contact-info h2{
+    color:red;
+}
+
+.contact-info p{
+    margin:10px 0;
+}
+.page-container{
+    max-width:1320px;
+    width:100%;
+    margin:0 auto;
+    padding:0 20px;
+    box-sizing:border-box;
+}
